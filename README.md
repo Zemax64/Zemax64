@@ -5,7 +5,7 @@
   <!-- 打字特效 -->
   <a href="https://github.com/Zemax64">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=70a5fd&center=true&vCenter=true&width=620&height=100&lines=Hi+there%2C+I'm+Zemax64+%F0%9F%91%8B;%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E7%A1%95%E5%A3%AB+%7C+Optical+Engineering;Zemax+%E5%85%89%E5%AD%A6%E8%AE%BE%E8%AE%A1+%C2%B7+%E9%A3%9E%E7%A7%92%E6%BF%80%E5%85%89%E5%8A%A0%E5%B7%A5;Python+%E7%A7%91%E7%A0%94%E7%BB%98%E5%9B%BE+%C2%B7+%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0969da&center=true&vCenter=true&width=620&height=100&lines=Hi+there%2C+I'm+Zemax64+%F0%9F%91%8B;%E5%85%89%E5%AD%A6%E5%B7%A5%E7%A8%8B%E7%A1%95%E5%A3%AB+%7C+Optical+Engineering;Zemax+%E5%85%89%E5%AD%A6%E8%AE%BE%E8%AE%A1+%C2%B7+%E9%A3%9E%E7%A7%92%E6%BF%80%E5%85%89%E5%8A%A0%E5%B7%A5;Python+%E7%A7%91%E7%A0%94%E7%BB%98%E5%9B%BE+%C2%B7+%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90"
       alt="Typing SVG"
     />
   </a>
@@ -14,7 +14,7 @@
 
   <!-- 访客徽章 -->
   <img
-    src="https://komarev.com/ghpvc/?username=Zemax64&label=Profile+views&color=70a5fd&style=flat-square"
+    src="https://komarev.com/ghpvc/?username=Zemax64&label=Profile+views&color=0969da&style=flat-square"
     alt="访客计数"
   />
 
@@ -60,7 +60,7 @@
 <div align="center">
 
   <img
-    src="https://github-trophy.vercel.app/?username=Zemax64&theme=tokyonight&no-frame=true&column=6&margin-w=10"
+    src="https://github-trophy.vercel.app/?username=Zemax64&theme=flat&no-frame=true&column=6&margin-w=10"
     alt="GitHub Trophy"
   />
 
@@ -72,12 +72,12 @@
 
   <img
     height="170"
-    src="https://github-stats-extended.vercel.app/api?username=Zemax64&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    src="https://github-stats-extended.vercel.app/api?username=Zemax64&show_icons=true&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a&icon_color=0969da&count_private=true"
     alt="GitHub Stats"
   />
   <img
     height="170"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zemax64&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Zemax64&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a&langs_count=8"
     alt="Top Languages"
   />
 
@@ -88,7 +88,7 @@
 <div align="center">
 
   <img
-    src="https://streak-stats.demolab.com?user=Zemax64&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=Zemax64&hide_border=true&background=ffffff&border=e5e7eb&stroke=0969da&ring=0969da&fire=e8912c&currStreakLabel=1f2328&sideLabels=57606a&dates=57606a"
     alt="GitHub Streak"
   />
 
@@ -99,7 +99,7 @@
 <div align="center">
 
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Zemax64&theme=tokyo-night&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Zemax64&hide_border=true&bg_color=ffffff&line=0969da&color=57606a&point=0969da&area_color=0969da"
     alt="Activity Graph"
   />
 
@@ -110,7 +110,7 @@
 <div align="center">
 
   <img
-    src="https://github-readme-quotify.vercel.app/api?theme=tokyonight&type=horizontal"
+    src="https://github-readme-quotify.vercel.app/api?theme=light&type=horizontal"
     alt="Random Quote"
   />
 
