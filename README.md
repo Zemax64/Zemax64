@@ -1,3 +1,5 @@
+<img src="./assets/banner.png" alt="光学工程主题横幅" width="100%" />
+
 <div align="center">
 
   <!-- 打字特效 -->
@@ -20,12 +22,16 @@
 
 ## 👋 关于我 About Me
 
+<img align="right" alt="飞秒激光光学平台" width="340" src="./assets/setup.png" />
+
 - 🎓 山东大学 **光学工程硕士** 在读，预计 2027 年 6 月毕业
 - 🔬 研究方向：**飞秒激光冲击强化**、激光与物质相互作用
 - 💡 兴趣领域：光学设计（Zemax OpticStudio）、光束整形、材料表征（XRD / XPS / EBSD）
 - 💻 热衷于用 Python 提升科研效率，自研科研绘图脚手架与数据处理工具
 - 🌱 正在探索：半导体工艺、前端开发、AI 多智能体
 - 📍 坐标：山东 · 济南
+
+<br clear="right" />
 
 ## 🛠️ 技术栈 Tech Stack
 
@@ -95,6 +101,17 @@
   <img
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Zemax64&theme=tokyo-night&hide_border=true"
     alt="Activity Graph"
+  />
+
+</div>
+
+## 💬 每日箴言 Quote
+
+<div align="center">
+
+  <img
+    src="https://github-readme-quotify.vercel.app/api?theme=tokyonight&type=horizontal"
+    alt="Random Quote"
   />
 
 </div>
